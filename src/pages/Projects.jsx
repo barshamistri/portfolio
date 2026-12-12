@@ -189,12 +189,12 @@ function Projects() {
                     </a>
 
                     <a
-                      href={project.demo}
+                      href= "https://bazar-store-theta.vercel.app"
                       target="_blank"
                       rel="noreferrer"
                       className="rounded-lg bg-violet-600 px-5 py-3 text-sm font-medium transition hover:bg-violet-500"
                     >
-                      Live Demo →
+                     <a href=""> Live Demo →</a>
                     </a>
 
                   </div>
