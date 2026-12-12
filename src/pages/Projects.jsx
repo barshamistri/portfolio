@@ -194,7 +194,7 @@ function Projects() {
                       rel="noreferrer"
                       className="rounded-lg bg-violet-600 px-5 py-3 text-sm font-medium transition hover:bg-violet-500"
                     >
-                     <a href=""> Live Demo →</a>
+                      Live Demo →
                     </a>
 
                   </div>
